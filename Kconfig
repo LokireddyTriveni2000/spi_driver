@@ -1,0 +1,9 @@
+config MY_RTC_DRIVER
+	tristate "Custom I2C RTC Driver"
+	depends on I2C
+	help
+	  This driver supports custom RTC device
+	  communication over I2C interface.
+
+	  The driver can read and write
+	  RTC time/date registers.
