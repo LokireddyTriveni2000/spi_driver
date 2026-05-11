@@ -1,1 +1,0 @@
-cmd_drivers/spi_driver/spi1.ko := arm-linux-gnueabihf-ld -r -EL -z noexecstack --build-id=sha1  -T scripts/module.lds -o drivers/spi_driver/spi1.ko drivers/spi_driver/spi1.o drivers/spi_driver/spi1.mod.o;  true
